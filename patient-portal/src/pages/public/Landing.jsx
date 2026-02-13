@@ -2,6 +2,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Calendar, Users, Activity, Phone } from 'lucide-react';
 import useAuthStore from '@/store/authStore';
+import landingVideo from '@/assets/Landing Video.mov';
 
 const Landing = () => {
     const { isAuthenticated } = useAuthStore();
@@ -27,7 +28,7 @@ const Landing = () => {
                         muted
                         playsInline
                         className="w-full h-full object-cover"
-                        src="https://videos.pexels.com/video-files/7579951/7579951-uhd_2560_1440_25fps.mp4"
+                        src={landingVideo}
                     >
                         {/* Fallback image if video fails or not supported */}
                         <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&q=80&w=2000" alt="Hospital interior" className="w-full h-full object-cover" />
